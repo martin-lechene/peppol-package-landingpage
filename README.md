@@ -11,8 +11,8 @@ Static marketing site and integration overview for [**peppol-package/laravel-pep
 
 | Repository | Role |
 |------------|------|
-| [peppol-package-laravel](https://github.com/peppol-package/peppol-package-laravel) | Composer package source |
-| [peppol-package-demo](https://github.com/peppol-package/peppol-package-demo) | Laravel demo + playground |
+| [peppol-package-laravel](https://github.com/martin-lechene/peppol-package-laravel) | Composer package source |
+| [peppol-package-demo](https://github.com/martin-lechene/peppol-package-demo) | Laravel demo + playground |
 
 ## Local preview
 
